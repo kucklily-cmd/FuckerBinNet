@@ -1,0 +1,41 @@
+{
+  "delta_miou5_pp": {
+    "all": 0.18265036048302763,
+    "interior": 0.3822906958116157,
+    "boundary": 0.3121781517223643
+  },
+  "delta_car_iou_pp": 1.6190076343554183,
+  "major_baseline_interior_errors": [
+    {
+      "gt": "Building",
+      "pred": "ImSurf",
+      "d0": 597664,
+      "apem": 523323
+    },
+    {
+      "gt": "Tree",
+      "pred": "LowVeg",
+      "d0": 284361,
+      "apem": 314742
+    },
+    {
+      "gt": "ImSurf",
+      "pred": "Building",
+      "d0": 246481,
+      "apem": 382751
+    },
+    {
+      "gt": "LowVeg",
+      "pred": "Tree",
+      "d0": 224904,
+      "apem": 225716
+    },
+    {
+      "gt": "ImSurf",
+      "pred": "LowVeg",
+      "d0": 217738,
+      "apem": 216790
+    }
+  ],
+  "d4_confirm": true
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+data/
+model_weights/
+lightning_logs/
+run_logs/
+fig_results/
+experiments/vaihingen/test_logs/
